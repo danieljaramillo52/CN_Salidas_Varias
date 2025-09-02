@@ -1,0 +1,127 @@
+
+# Configuraciones de usuario. 
+
+#dict_cedis
+dict_cedis:
+  "BARRANQUILLA": "Parque Logístico Caribe Verde, Carrera 9G # 110 - 187 Bodega 1C"
+  "CARTAGENA": "Centro Logístico Bloc Port, Carrera 56 # 7C - 39 Bodega 9B"
+  "BOGOTÁ": "Carrera 78G # 16D-31 Barrio Visión Colombia"
+  "BUCARAMANGA": "Carrera 14 #57-161 Vegas De Villamizar, Girón, Santander"
+  "CALI": "Cra 36 # 10 - 549 Bodega 7 - Centro Empresarial El Cortijo, Acopi-Yumbo"
+  "IBAGUÉ": "Carrera 5ta Calle 111 Barrio Santa Ana Bodega N° 7"
+  "MEDELLÍN": "Portal Industrial del Sur, Carrera 47 No. 100 Sur - 40 La Estrella - Variante Caldas"
+  "PEREIRA": "Variante Turín La Badea, Zona Industrial Antigua Plaza De Ferias Bodega 4, Dos Quebradas (Rda)"
+
+columnas_adicionales:
+  - Material
+  - NEGOCIO 
+  - CATEGORIA
+
+list_doc1: # Hace referencia al canal. (Documento 1).
+  - CADENAS
+  - AUTOSERVICIOS
+  - TRADICIONAL
+  - GENERICO
+  - BIENESTAR
+  - DROGUERÍAS
+
+list_doc2: # Dcoumnentos definidos por el usuario (Documento 2).
+  - BPO
+  - NUTRESA
+  - PROMOTORES
+  - ALTILLANO_BPO
+
+cupos_impulso:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5 
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+
+cols_seleccionar:
+  - Material
+  - NEGOCIO
+  - MERCADEO
+  - CÓDIGO DE PARAMETRIZACIÓN
+
+lista_columnas_finales: 
+  - Regional
+  - Documento 1
+  - Documento 2
+  - NEGOCIO
+  - MERCADEO
+  - CÓDIGO DE PARAMETRIZACIÓN
+  - Material
+  - Cantidad
+  - Dirección
+
+url_app_apscritp: https://script.google.com/macros/s/AKfycbxrLMi97hhKLNp6aL0a6fumxo6TvZvXX58bX1WaSSesF5aoKcfdMOUnCSHa7wGE62ApMQ/exec
+
+textos:
+  titulo_principal: "Interfaz Interactiva con Múltiples Selecciones"
+  subtitulo: "Selección de Materiales y Porcentajes"
+  agregar_fila: "Agregar nueva fila"
+  seleccionar_materiales: "Seleccionar Materiales"
+  seleccionar_meses: "Seleccionar Meses"
+  construir_tabla: "Construir tabla"
+  seleccion_material_placeholder: "Selecciona un material:"
+  seleccion_mes_placeholder: "Selecciona un mes:"
+  mensaje_exito: "¡Perfecto, los materiales suman el "
+  mensaje_advertencia: "Ajusta los valores. Los materiales aún no suman el "
+  mensaje_error: "Ajusta los valores. Los materiales no pueden sumar más del " 
+
+dict_semanas:
+  2  : 2
+  3  : 3
+  4  : 4
+  5  : 5
+  6  : 6
+  7  : 7
+  8  : 8
+  9  : 9
+  10 : 10
+  11 : 11
+  12 : 12
+  13 : 13
+  14 : 14
+  15 : 15
+
+dict_cols:
+  cols_comunes: &cols_comn
+    negocio: "NEGOCIO"
+    categoria: "CATEGORIA"
+    marca: "MARCA"
+    referencia: "REFERENCIA"
+    codigo_material: "Cod Material"
+    descripcion_material: "Descr.Material"
+    contactos_dia: "Contactos por día"
+  cols_df_preparacion:
+    <<: *cols_comn 
+    gramos_empaque: "Gramos por empaque"
+    ml_empaque: "ML por empaque"
+    gramos_ml_contacto: "Gramos o Ml por Contacto"
+    tamano_vaso_ml: "Tamaño vaso ML"
+    gramos_porcion: "Gramos por Porción"
+    tamano_vaso: "Tamaño vaso"
+  cols_df_muestras:
+    <<: *cols_comn
+    muestra_x_empq: "Muestras por empaque"
+  cols_concat:
+    gramos_mililitros_x_empaque: ["Gramos por empaque", "ML por empaque"]
+    codigo_y_descripcion_mat: ["Cod Material", "Descr.Material"]
+  cols_adicionales:
+    gr_ml_empaque : "gramos_mililitros_x_empaque"
+    cod_desp_x_mat : "codigo_y_descripcion_mat"
+    total_degustaciones : "Cantidad de degustaciones"
+    muestras_x_empaque : "Muestras por empaque"
+
